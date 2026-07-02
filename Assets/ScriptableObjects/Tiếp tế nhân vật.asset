@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc4a8fdb9c2ade141b403f8c82a1bfbe, type: 3}
+  m_Name: "Ti\u1EBFp t\u1EBF nh\xE2n v\u1EADt"
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: "Ti\u1EBFp t\u1EBF nh\xE2n v\u1EADt"
+  artwork: {fileID: 3862065106124739168, guid: eca473cc89ef45545bf2ea6419485c80, type: 3}
+  description: "Ch\u1ECDn 1 nh\xE2n v\u1EADt ti\u1EBFn c\u1EA5p trong b\u1ED9 b\xE0i
+    v\xE0 r\xFAt l\xEAn tay"
+  cardType: 2
+  maxHP: 0
+  attack: 0
+  upgradeSPCost: 0
+  baseCharacter: {fileID: 0}
+  hasUltimate: 0
+  ultimateSPCost: 0
+  ultimateEffect: 0
+  ultimateDamage: 0
+  ultimateValue: 0
+  ultimateDescription: 
+  hasQTE: 0
+  qteCondition: 0
+  qteEffect: 0
+  qteValue: 0
+  qteLimitOnce: 0
+  qteDescription: 
+  spellEffect: 13
+  spellValue: 1

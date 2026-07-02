@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc4a8fdb9c2ade141b403f8c82a1bfbe, type: 3}
+  m_Name: Herrscher of Truth
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: Herrscher of Truth
+  artwork: {fileID: 3548987017348531361, guid: 6f30d1167ad88e54cb5f117246b8b9fe, type: 3}
+  description: "Sau khi l\xE1 b\xE0i n\xE0y s\u1EED d\u1EE5ng th\u1EBB t\u1EA5n c\xF4ng,
+    c\xF3 th\u1EC3 b\u1ECF 2 l\xE1 b\xE0i \u0111\u1EC3 g\xE2y s\xE1t th\u01B0\u01A1ng
+    t\u01B0\u01A1ng \u1EE9ng l\u1EF1c c\xF4ng hi\u1EC7n t\u1EA1i cho t\u1EA5t c\u1EA3
+    k\u1EBB \u0111\u1ECBch"
+  cardType: 4
+  maxHP: 15
+  attack: 3
+  upgradeSPCost: 5
+  baseCharacter: {fileID: 11400000, guid: 09b28e62ac8fbcd44b02d53dc943c517, type: 2}
+  hasUltimate: 0
+  ultimateSPCost: 0
+  ultimateDamage: 0
+  ultimateDescription: 
+  hasQTE: 1
+  qteCondition: 0
+  qteEffect: 5
+  qteValue: 2
+  qteLimitOnce: 1
+  qteDescription: "C\xF3 th\u1EC3 d\xF9ng khi \u0111\u1ED3ng \u0111\u1ED9i d\xF9ng
+    th\u1EBB t\u1EA5n c\xF4ng:\nR\xFAt 2 l\xE1 b\xE0i. T\u1ED1i \u0111a m\u1ED9t
+    l\u01B0\u1EE3t k\xEDch ho\u1EA1t 1 l\u1EA7n"
+  spellEffect: 0
+  spellValue: 0

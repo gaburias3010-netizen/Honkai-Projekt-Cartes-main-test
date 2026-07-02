@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc4a8fdb9c2ade141b403f8c82a1bfbe, type: 3}
+  m_Name: "N\xE9"
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: "N\xE9"
+  artwork: {fileID: 8418818924130456378, guid: 91a74456951571242885887551f58bea, type: 3}
+  description: 
+  cardType: 1
+  maxHP: 0
+  attack: 0
+  upgradeSPCost: 0
+  baseCharacter: {fileID: 0}
+  hasUltimate: 0
+  ultimateSPCost: 0
+  ultimateDamage: 0
+  ultimateDescription: 
+  hasQTE: 0
+  qteCondition: 0
+  qteEffect: 0
+  qteValue: 0
+  qteDescription: 
+  spellEffect: 0
+  spellValue: 0

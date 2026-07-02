@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc4a8fdb9c2ade141b403f8c82a1bfbe, type: 3}
+  m_Name: "Thu\u1ED1c tr\u1ECB li\u1EC7u"
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: "Thu\u1ED1c tr\u1ECB li\u1EC7u"
+  artwork: {fileID: -3756277015914011792, guid: e31d6ea3c6475ca4ab58e431869a9428, type: 3}
+  description: "Ch\u1EC9 \u0111\u1ECBnh 1 nh\xE2n v\u1EADt phe ta, h\u1ED3i 7HP"
+  cardType: 2
+  maxHP: 0
+  attack: 0
+  upgradeSPCost: 0
+  baseCharacter: {fileID: 0}
+  hasUltimate: 0
+  ultimateSPCost: 0
+  ultimateEffect: 0
+  ultimateDamage: 0
+  ultimateValue: 0
+  ultimateDescription: 
+  hasQTE: 0
+  qteCondition: 0
+  qteEffect: 0
+  qteValue: 0
+  qteLimitOnce: 0
+  qteDescription: 
+  spellEffect: 4
+  spellValue: 7

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc4a8fdb9c2ade141b403f8c82a1bfbe, type: 3}
+  m_Name: "Silver Wolf - Ch\u1EBF d\u1ED9 S\xF3i T\xF4n"
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: "Silver Wolf - Ch\u1EBF \u0111\u1ED9 S\xF3i T\xF4n"
+  artwork: {fileID: -506849520854379485, guid: a6acea523bfc22542a90378744ecef5e, type: 3}
+  description: "Silver Wolf ti\u1EBFn v\xE0o ch\u1EBF \u0111\u1ED9 S\xF3i T\xF4n,
+    c\u01B0\u1EDBp to\xE0n b\u1ED9 \u0111i\u1EC3m k\u1EF9 n\u0103ng c\u1EE7a \u0111\u1ED1i
+    th\u1EE7, ch\u1EBF \u0111\u1ED9 n\xE0y duy tr\xEC 2 l\u01B0\u1EE3t.\nV\u1EDBi
+    m\u1ED7i \u0111i\u1EC3m k\u1EF9 n\u0103ng c\u01B0\u1EDBp \u0111\u01B0\u1EE3c,
+    Silver Wolf t\u0103ng 1 l\u01B0\u1EE3ng atk t\u01B0\u01A1ng \u1EE9ng.\nV\u1EDBi
+    m\u1ED7i 2 \u0111i\u1EC3m k\u1EF9 n\u0103ng c\u01B0\u1EDBp \u0111\u01B0\u1EE3c,
+    Silver Wolf t\u1EA1o ra th\xEAm 1 th\u1EBB t\u1EA5n c\xF4ng tr\xEAn tay(l\xE0m
+    tr\xF2n l\xEAn). "
+  cardType: 3
+  maxHP: 15
+  attack: 5
+  upgradeSPCost: 0
+  baseCharacter: {fileID: 0}
+  hasUltimate: 0
+  ultimateSPCost: 0
+  ultimateDamage: 0
+  ultimateDescription: 
+  hasQTE: 0
+  qteCondition: 0
+  qteEffect: 0
+  qteValue: 0
+  qteDescription: 
+  spellEffect: 0
+  spellValue: 0

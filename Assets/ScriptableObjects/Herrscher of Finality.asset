@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc4a8fdb9c2ade141b403f8c82a1bfbe, type: 3}
+  m_Name: Herrscher of Finality
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: Herrscher of Finality
+  artwork: {fileID: -415332972996999706, guid: 14d7d7c2dfba9364c83ee0dd39a6e280, type: 3}
+  description: 
+  cardType: 4
+  maxHP: 10
+  attack: 5
+  upgradeSPCost: 5
+  baseCharacter: {fileID: 11400000, guid: d2dfb5bc1119c0949909c2dbcdddca6b, type: 2}
+  hasUltimate: 1
+  ultimateSPCost: 8
+  ultimateEffect: 4
+  ultimateDamage: 0
+  ultimateValue: 0
+  ultimateDescription: "Ti\xEAu hao SP: 8\nB\u1ECF \xEDt nh\u1EA5t 1 l\xE1 b\xE0i,
+    g\xE2y s\xE1t th\u01B0\u01A1ng b\u1EB1ng (L\u1EF1c c\xF4ng + s\u1ED1 l\u01B0\u1EE3ng
+    b\xE0i \u0111\xE3 b\u1ECF) l\xEAn to\xE0n b\u1ED9 k\u1EBB \u0111\u1ECBch. "
+  hasQTE: 0
+  qteCondition: 0
+  qteEffect: 3
+  qteValue: 0
+  qteLimitOnce: 0
+  qteDescription: "C\xF3 th\u1EC3 d\xF9ng khi \u0111\u1ED3ng \u0111\u1ED9i g\xE2y
+    s\xE1t th\u01B0\u01A1ng cho to\xE0n b\u1ED9 k\u1EBB \u0111\u1ECBch\nG\xE2y s\xE1t
+    th\u01B0\u01A1ng b\u1EB1ng l\u1EF1c c\xF4ng hi\u1EC7n t\u1EA1i cho to\xE0n b\u1ED9
+    k\u1EBB \u0111\u1ECBch."
+  spellEffect: 0
+  spellValue: 0

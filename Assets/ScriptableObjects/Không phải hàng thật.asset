@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc4a8fdb9c2ade141b403f8c82a1bfbe, type: 3}
+  m_Name: "Kh\xF4ng ph\u1EA3i h\xE0ng th\u1EADt"
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: "Kh\xF4ng ph\u1EA3i h\xE0ng th\u1EADt"
+  artwork: {fileID: 5626332841739715172, guid: a38ec9f0a38103b4cbe4429145d9c838, type: 3}
+  description: "G\xE2y 2 s\xE1t th\u01B0\u01A1ng l\xEAn to\xE0n b\u1ED9 k\u1EBB \u0111\u1ECBch"
+  cardType: 2
+  maxHP: 0
+  attack: 0
+  upgradeSPCost: 0
+  baseCharacter: {fileID: 0}
+  hasUltimate: 0
+  ultimateSPCost: 0
+  ultimateEffect: 0
+  ultimateDamage: 0
+  ultimateValue: 0
+  ultimateDescription: 
+  hasQTE: 0
+  qteCondition: 0
+  qteEffect: 0
+  qteValue: 0
+  qteLimitOnce: 0
+  qteDescription: 
+  spellEffect: 3
+  spellValue: 2

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc4a8fdb9c2ade141b403f8c82a1bfbe, type: 3}
+  m_Name: Bronya Zaychik
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: Bronya Zaychik
+  artwork: {fileID: 638267263984650876, guid: aa845ac2384b5d34c8901945dbcdcf03, type: 3}
+  description: 
+  cardType: 3
+  maxHP: 15
+  attack: 1
+  upgradeSPCost: 0
+  baseCharacter: {fileID: 0}
+  hasUltimate: 0
+  ultimateSPCost: 0
+  ultimateDamage: 0
+  ultimateDescription: 
+  hasQTE: 1
+  qteCondition: 0
+  qteEffect: 5
+  qteValue: 1
+  qteLimitOnce: 1
+  qteDescription: " C\xF3 th\u1EC3 d\xF9ng khi \u0111\u1ED3ng \u0111\u1ED9i d\xF9ng
+    th\u1EBB t\u1EA5n c\xF4ng:\nR\xFAt 1 l\xE1 b\xE0i. M\u1ED7i l\u01B0\u1EE3t t\u1ED1i
+    \u0111a r\xFAt 1 l\xE1 b\xE0i"
+  spellEffect: 0
+  spellValue: 0
